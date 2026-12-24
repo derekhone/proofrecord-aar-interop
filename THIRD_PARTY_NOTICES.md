@@ -1,6 +1,8 @@
 # Third-party notices and license map
 
-## License map
+## License map for the original v0.1.0-rc.4 release
+
+The table describes the [baseline release](https://github.com/derekhone/proofrecord-aar-interop/tree/198e63233b6aac4764e78880c0e1feccadadec29). The [current notice](LICENSE) covers subsequent RF-owned additions. All existing rights and third-party notices remain in effect.
 
 | Files | License | Copyright / source |
 |---|---|---|
@@ -10,7 +12,7 @@
 | `LICENSES/AAR-Apache-2.0.txt`, `LICENSES/AAR-SPEC-CC-BY-4.0.txt` | Verbatim license texts, reproduced unmodified | Apache Software Foundation; Creative Commons |
 | RFC 8032 Section 7.1 test vectors 1 and 2 (hex data in `tests/run_tests.py`, rows U01 and U02) | Used as test data, with attribution (see below) | Copyright (c) 2017 IETF Trust and the persons identified as the document authors |
 
-The MIT License in `LICENSE` covers only the files in this repository that Remnant Fieldworks Inc. authored. It does not relicense third-party material, and it does not license any other ExecutionProof software, specification, service, trademark or other intellectual property.
+The MIT License in `LICENSE` covers only the original release files that Remnant Fieldworks Inc. authored. It does not relicense third-party material, and it does not license any other ExecutionProof software, specification, service, trademark or other intellectual property.
 
 ## Agent Action Receipts (AAR)
 

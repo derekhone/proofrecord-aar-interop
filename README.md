@@ -1,5 +1,8 @@
 # proofrecord-aar-interop: signed ProofRecord™ and Agent Action Receipts (AAR) interoperability demonstration
 
+> **Reuse terms · December 24, 2026**
+> New RF-owned material after the [previous revision](https://github.com/derekhone/proofrecord-aar-interop/tree/198e63233b6aac4764e78880c0e1feccadadec29) is reserved for reading and citation unless separately licensed or permitted by law. Earlier licenses remain in force for the material they cover. See [LICENSE](LICENSE).
+
 **Release candidate v0.1.0-rc.4. Synthetic data only. Not production. Not independently reviewed. Not formal AAR conformance. Not endorsed by AAR.**
 
 This package lets anyone check, offline:
@@ -39,7 +42,7 @@ Full reproduction, including AAR's own verifier and all 97 test rows: see **REPR
 | `fixtures/` | All ProofRecords, keys and AAR bundles the tests use |
 | `evidence/` | Recorded same-author runs: positive binding report and the 16-bundle observation |
 | `SECURITY.md`, `SECURITY_MODEL.md`, `KNOWN_LIMITATIONS.md` | Security reporting, what a MATCH does and does not mean, limitations and known issues |
-| `LICENSE`, `THIRD_PARTY_NOTICES.md`, `LICENSES/` | MIT License for RF-authored files; license map and third-party notices |
+| `LICENSE`, `THIRD_PARTY_NOTICES.md`, `LICENSES/` | Terms for new material, prior MIT notice, license map and third-party notices |
 | `CITATION.cff`, `AUTHORS.md`, `.zenodo.json`, `ZENODO_ABSTRACT.md` | Citation and archival metadata |
 | `RELEASE_NOTES.md`, `SHA256SUMS.txt` | Release notes and integrity manifest |
 
@@ -65,7 +68,7 @@ If you find a false MATCH or a disagreement this verifier misses, report it with
 
 ## License and scope
 
-RF-authored files are released under the MIT License (`LICENSE`). Third-party material keeps its own license: AAR-derived fixtures are Apache License 2.0. No third-party code is bundled; Ed25519 verification uses the PyNaCl runtime dependency (Apache License 2.0; bundles libsodium, ISC License), which you install yourself. The per-file map is in `THIRD_PARTY_NOTICES.md`.
+RF-authored files in v0.1.0-rc.4 retain the MIT License. The [license notice](LICENSE) distinguishes earlier releases from new RF-owned material. The [original release manifest](https://github.com/derekhone/proofrecord-aar-interop/blob/198e63233b6aac4764e78880c0e1feccadadec29/SHA256SUMS.txt) verifies the baseline version. The manifest in this checkout covers the current files. Third-party material keeps its own license: AAR-derived fixtures are Apache License 2.0. No third-party code is bundled; Ed25519 verification uses the PyNaCl runtime dependency (Apache License 2.0; bundles libsodium, ISC License), which you install yourself. The per-file map is in `THIRD_PARTY_NOTICES.md`.
 
 This release publishes only the interoperability contract needed to verify the example independently: the ProofRecord signature input and encoding (`PROOFRECORD_SIGNATURE_SPEC.md`) and the AAR citation and comparison rules (`AAR_INTEROPERABILITY_CONTRACT.md`). It does not license any other ExecutionProof software, specification, service, trademark or other intellectual property, and it makes no statement of patent clearance or freedom to operate.
 

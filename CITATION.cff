@@ -3,7 +3,7 @@ message: "If you use this software, please cite it using these metadata."
 type: software
 title: "proofrecord-aar-interop: signed ProofRecord and Agent Action Receipts (AAR) interoperability demonstration"
 version: "0.1.0-rc.4"
-license: MIT
+license-url: "https://github.com/derekhone/proofrecord-aar-interop/blob/main/LICENSE"
 authors:
   - family-names: "Hone"
     given-names: "Derek"

@@ -13,6 +13,6 @@
     {"identifier": "10.5281/zenodo.22002829", "relation": "references", "resource_type": "dataset"},
     {"identifier": "10.5281/zenodo.21940858", "relation": "references", "resource_type": "dataset"}
   ],
-  "license": "mit",
-  "notes": "Release candidate. License: MIT for RF-authored files; third-party files keep their own licenses (Apache-2.0 AAR fixtures). No third-party code is bundled; Ed25519 verification uses the PyNaCl runtime dependency (Apache-2.0, bundling libsodium under ISC). See THIRD_PARTY_NOTICES.md in the archive."
+  "access_right": "closed",
+  "notes": "See LICENSE for new material. In the v0.1.0-rc.4 baseline, MIT applies to RF-authored files and third-party files keep their own licenses (Apache-2.0 AAR fixtures). No third-party code is bundled; Ed25519 verification uses the PyNaCl runtime dependency (Apache-2.0, bundling libsodium under ISC). See THIRD_PARTY_NOTICES.md in the archive."
 }
